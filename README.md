@@ -99,7 +99,7 @@ Verified locally against a real MongoDB instance (production build):
 
 ## 11. Items requiring client confirmation before launch
 
-1. **Phone and email:** brochure shows 249-481-3400 / contact@hipcabinetpainting.ca; onboarding form shows 705-220-1967 / a Gmail address. The site uses the brochure details (editable in Settings).
+1. **Phone and email:** confirmed by the client as 705-220-1967 / hip.homes123@gmail.com (editable in Settings).
 2. **Domain:** brochure says hipcabinetpainting.ca; onboarding lists existing hipcabinets.ca. Confirm which is primary and set `APP_URL`.
 3. **Original logo:** upload `HIP_Master_Logo` (transparent) in **Settings → Branding**, or place it at `public/images/branding/HIP_Master_Logo.webp` before running the seed. Until then a neutral "HIP" badge placeholder is shown.
 4. **Gallery:** no client project photos were supplied. The gallery shows an honest "being updated" message until real projects are added. Do not add stock images as client work.
